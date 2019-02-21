@@ -14,4 +14,4 @@ Original instructions can be found on the [forum](https://forum.openwrt.org/t/tp
 
 6. **Hold** the reset button, power on the router and keep holding the RESET button for about 6-7 seconds until tp_recovery.bin has been copied across (the device will download the file, write it to flash and then reboot). Once the copy window disappears release the button. Change the network adapter's configuration back in order to automatically obtain an IP address.
 
-7. SSH into 192.168.1.1 to check that it is working.
+7. If everything goes well your should be able to ssh into 192.168.1.1 to check that it is functioning properly.

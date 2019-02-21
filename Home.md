@@ -12,4 +12,6 @@ Original instructions can be found on the [forum](https://forum.openwrt.org/t/tp
 
 5. Plug the router's LAN cable into the PC without powering it on (i.e. the router).
 
-6. **Press** the reset button, power on the router and keep pressing the RESET button for about 6-7 seconds until tp_recovery.bin has been copied across. Once the copy windows disappears 
+6. **Hold** the reset button, power on the router and keep holding the RESET button for about 6-7 seconds until tp_recovery.bin has been copied across (the device will download the file, write it to flash and then reboot). Once the copy window disappears release the button. Change the network adapter's configuration back in order to automatically obtain an IP address.
+
+7. ssh 192.168.1.1
